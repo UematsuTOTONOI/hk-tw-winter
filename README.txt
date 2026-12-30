@@ -42,3 +42,8 @@ TOTONOI 香港・台湾向けLP 冬版（2026-27）
 ■ 素材
  ドローン写真：2026/11/11 撮影4枚。富士山の位置を合わせ、空の上部を延長加工。
  アイコン：ICOMO（https://icomo-ten.vercel.app/ 商用可・表記不要・素材としての再配布不可）
+
+■ 書体（fonts/ フォルダ。すべて SIL Open Font License・商用可）
+ 見出し Cactus Classical Serif ／ 本文 Chiron GoRound TC ／ 数字 Jost
+ 表示を速くするため、LPで使っている文字だけを収めています。文章に新しい漢字を足すと、
+ その字だけ端末標準の書体になるので、文章を変えたら書体ファイルも作り直してください。
